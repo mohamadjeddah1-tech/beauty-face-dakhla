@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Beauty Face Dakhla | Cosmétiques, maquillage, parfums et coiffure</title>
+<meta name="description" content="Magasin de beauté à Dakhla : soins, parapharmacie, maquillage, parfums, coiffure et matériel pro. Boulevard Ahmed Bahnini, en face des assurances AXA. Ouvert jusqu'à minuit.">
+<!-- MAQUETTE : quand la boutique valide, retirer la ligne noindex ci-dessous et la barre #maquette, puis mettre la vraie adresse du site dans og:url, og:image et "image" plus bas. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:site_name" content="Beauty Face">
+<meta property="og:title" content="Beauty Face Dakhla">
+<meta property="og:description" content="Soins, maquillage, parfums, coiffure et matériel pro. Boulevard Ahmed Bahnini, ouvert jusqu'à minuit.">
+<meta property="og:url" content="https://mohamadjeddah1-tech.github.io/beauty-face-dakhla/">
+<meta property="og:image" content="https://mohamadjeddah1-tech.github.io/beauty-face-dakhla/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d6001c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/yeseva-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/alexandria-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["HealthAndBeautyBusiness","Store"],"name":"Beauty Face Produits Cosmétiques","alternateName":["Beauty Face","بيوتي فيس"],"image":"https://mohamadjeddah1-tech.github.io/beauty-face-dakhla/og.jpg","telephone":"+212623424353",
+"address":{"@type":"PostalAddress","streetAddress":"2 Boulevard Ahmed Bahnini, Massira 2","addressLocality":"Dakhla","postalCode":"73000","addressCountry":"MA"},
+"geo":{"@type":"GeoCoordinates","latitude":23.6891378,"longitude":-15.9421758},
+"hasMap":"https://www.google.com/maps/search/?api=1&query=23.6891378,-15.9421758&query_place_id=ChIJcyyzVQBJIgwR8cKHzmrON5s",
+"sameAs":["https://www.instagram.com/beau_tyface24","https://www.facebook.com/share/1CyJiC2s5H/","https://www.tiktok.com/@usertsrlgioi82"],
+"openingHoursSpecification":[
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"11:00","closes":"16:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"17:30","closes":"00:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"18:00","closes":"00:00"}]}
+</script>
+<style>
+@font-face{font-family:Yeseva;src:url(fonts/yeseva-latin.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC}
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-latin.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC}
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-arabic.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
+
+:root{color-scheme:light;
+--rouge:#d6001c;--rouge-f:#a90017;--rose:#ffdfe4;--rose-f:#ffc3cc;--vin:#3a0010;--jaune:#ffe14a;
+--titre:Yeseva,Alexandria,Georgia,serif;--texte:Alexandria,system-ui,sans-serif;
+--gut:max(20px,calc((100vw - 1340px)/2));--nav:64px;--bas:62px;
+--pose:linear(0,.42 13%,.86 25%,1.05 36%,1.075 44%,1.03 54%,.99 66%,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding:calc(var(--nav) + 16px) 0 90px;-webkit-text-size-adjust:100%}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;background:#fff;color:var(--vin);font:400 17px/1.6 var(--texte);overflow-x:clip;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+p,ul,figure,h1,h2,h3{margin:0;padding:0}
+ul{list-style:none}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+h1,h2,h3{font-family:var(--titre);font-weight:400;text-wrap:balance}
+h2{font-size:clamp(34px,4.5vw,62px);line-height:1.06}
+:lang(ar):is(h1,h2,h3),:lang(ar) :is(h1,h2,h3):not(:lang(fr)){font-family:Alexandria;font-weight:700;line-height:1.3}
+:lang(ar) h2{font-size:clamp(29px,3.7vw,50px)}
+:focus-visible{outline:3px solid var(--vin);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;inset-inline-start:12px;top:-80px;z-index:60;background:#fff;padding:12px 18px;border-radius:5px}
+.skip:focus{top:12px}
+.i{width:22px;height:22px;flex:none}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 26px;border-radius:99px;border:2px solid transparent;font-weight:600;font-size:16px;line-height:1.25;text-align:center;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn:active{transform:scale(.97)}
+.btn.rouge{background:var(--rouge);color:#fff}
+.btn.blanc{background:#fff;color:var(--rouge)}
+.btn.trait{border-color:currentColor;background:none}
+@media(hover:hover){.btn.rouge:hover{background:var(--rouge-f)}.btn.blanc:hover{background:var(--rose)}.sur-rouge .btn.trait:hover{background:#fff;color:var(--rouge);border-color:#fff}.btn.trait:hover{background:var(--rose)}}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.sur-rouge{background:var(--rouge);color:#fff}
+.sur-rouge :focus-visible,.sur-rouge:focus-visible{outline-color:#fff}
+
+/* barre maquette + navigation */
+#maquette{background:var(--vin);color:var(--rose);font-size:14px;line-height:1.4;display:flex;align-items:center;justify-content:center;gap:8px;padding:2px 8px 2px 20px}
+#maquette button{border:0;background:none;width:44px;height:44px;display:grid;place-items:center;flex:none}
+#maquette :focus-visible{outline-color:#fff}
+.nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:10px 28px;height:var(--nav);padding-inline:var(--gut)}
+.logo{display:flex;align-items:center;gap:10px;color:inherit;direction:ltr;min-height:44px}
+.logo .m{width:58px;height:40px}.logo .w{width:clamp(106px,35vw,138px);height:18px}
+.nav>nav{margin-inline-start:auto}.nav ul{display:none;gap:26px}
+.nav li a{display:block;padding:12px 0;text-decoration:none;font-weight:500;font-size:16px;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .25s}
+[dir=rtl] .nav li a{background-position-x:100%}
+.nav li a:hover{background-size:100% 2px}
+.nav .fin{display:flex;align-items:center;gap:6px;margin-inline-start:auto}
+.langue{border:0;background:none;min-height:44px;margin-inline-end:-12px;padding:0 12px;font-weight:600;font-size:16px;border-radius:99px}
+.langue:hover{background:var(--rouge-f)}
+.liste-b{display:none;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:#fff;color:var(--rouge);font-weight:600;font-size:16px;white-space:nowrap}
+.liste-b b{min-width:24px;height:24px;padding:0 6px;border-radius:99px;background:var(--rouge);color:#fff;font-size:14px;line-height:24px;text-align:center}
+@media(min-width:980px){:root{--nav:76px;--bas:0px}.nav ul{display:flex;gap:clamp(16px,1.8vw,26px)}.nav li a{font-size:clamp(15px,1.12vw,16px);white-space:nowrap}.nav .fin{margin-inline-start:0}.langue{margin:0}.liste-b{display:flex}.logo .m{width:clamp(58px,5vw,72px);height:50px}.logo .w{width:clamp(120px,12.2vw,176px);height:23px}}
+
+/* l'étagère : même composant partout. --H = hauteur des produits ; le bandeau rouge prend la hauteur des étiquettes */
+.row{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-inline:calc(var(--gut) - 3px);scrollbar-width:none;padding-top:14px;
+background:linear-gradient(var(--rouge-f),var(--rouge) 12px) 0 calc(var(--H) + 18px)/100% 100% no-repeat,linear-gradient(#fff,var(--rose-f)) 0 calc(var(--H) + 9px)/100% 9px no-repeat;
+box-shadow:0 18px 22px -16px rgba(110,0,22,.45)}
+@media(hover:hover){.row{scrollbar-width:thin;scrollbar-color:var(--rose-f) transparent}}
+.prod{flex:1 0 146px;display:flex;scroll-snap-align:start}
+.prod>*{display:flex;flex-direction:column;width:100%;padding:0;border:0;background:none;text-align:start;text-decoration:none;color:var(--vin);position:relative}
+.im{height:var(--H);display:flex;align-items:flex-end;justify-content:center;padding-inline:6px;position:relative;margin-bottom:4px}
+.im:after{content:"";position:absolute;inset:auto 12% -5px;height:11px;background:radial-gradient(closest-side,rgba(58,0,16,.5),transparent)}
+.im img{position:relative;z-index:1;height:calc(var(--H)*var(--s));width:auto;max-width:100%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;transition:translate .3s var(--pose),rotate .3s var(--pose)}
+@media(hover:hover){.prod>*:hover img{translate:0 -7px;rotate:-1.5deg}}
+.lab{flex:1;position:relative;margin:10px 3px;padding:8px;background:#fff;border-radius:4px;font-size:14px;line-height:1.3}
+.lab b{display:block;font-weight:700;padding-inline-end:22px;overflow-wrap:break-word}
+.lab i{position:absolute;top:5px;inset-inline-end:5px;min-width:24px;height:24px;border-radius:99px;background:var(--rose);color:var(--rouge-f);display:grid;place-items:center;font:700 14px/1 var(--texte)}
+.lab i svg{width:14px;height:14px}
+.mis .lab i{background:var(--rouge);color:#fff}
+.prod>:focus-visible{outline:0}
+.prod>:focus-visible .lab{outline:3px solid var(--vin);outline-offset:2px}
+.prix{position:absolute;z-index:2;top:max(2px,calc(var(--H)*(1 - var(--s)) - 9px));inset-inline-end:8px;background:var(--jaune);font-weight:800;font-size:16px;line-height:1;padding:8px 10px;border-radius:4px;rotate:6deg;box-shadow:0 2px 0 rgba(58,0,16,.18)}
+
+/* accueil */
+.hero{display:flex;flex-direction:column;min-height:min(calc(100svh - var(--nav) - 48px - var(--bas)),920px)}
+.hero .mots{flex:1;display:grid;align-content:center;gap:clamp(16px,min(2.6vw,3svh),34px);padding:clamp(20px,min(3.4vw,4.4svh),52px) var(--gut) clamp(8px,min(2vw,2.4svh),26px)}
+h1{font-size:clamp(45px,min(8.3vw,12.6svh),122px);line-height:.98;letter-spacing:-.012em}
+:lang(ar) h1{font-size:clamp(33px,min(10.3vw,9.6svh,40px + 3.4vw),92px);letter-spacing:0;line-height:1.28}
+.hero .bas{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 56px}
+.hero .dit{display:grid;gap:14px;max-width:33em;font-size:clamp(17px,1.35vw,20px);text-wrap:pretty}
+@media(max-width:979px){.hero .btn.trait{display:none}}
+.etat{display:inline-flex;align-items:center;gap:10px;font-weight:600}
+.etat:before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid currentColor;flex:none}
+.etat.ouvert:before{background:currentColor;animation:bat 2.4s infinite}
+@keyframes bat{0%{box-shadow:0 0 0 0 color-mix(in srgb,currentColor 60%,transparent)}70%,100%{box-shadow:0 0 0 11px transparent}}
+.sur-rouge .row{background-image:linear-gradient(#ffd3d9,#fff 10px),linear-gradient(#ff8d9a,#ffd3d9);padding-inline:calc(var(--gut) - 3px);box-shadow:none}
+.hero .row{--H:clamp(118px,30svh - 62px,236px);min-height:calc(var(--H) + 84px)}
+@supports not (height:1svh){h1,:lang(ar) h1{font-size:42px}.hero .row{--H:180px}}
+.hero .prod{flex-basis:118px}
+@media(min-width:980px){.hero .prod{flex-basis:106px}.hero .lab{font-size:clamp(13px,1vw,14.4px)}}
+@media(min-width:1280px){.hero .prod{flex-basis:100px}}
+.hero .im:after{background:radial-gradient(closest-side,rgba(58,0,16,.7),transparent)}
+.hero .lab{padding:2px 0;margin:8px 0;min-height:50px;display:grid;place-items:center;text-align:center;background:none;color:var(--rouge);font-weight:600;line-height:1.25}
+.hero .lab span{min-width:min-content;max-width:calc(100% - 14px)}
+.hero .prod>a:hover .lab{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.hero .im img,.anime .la .im img{animation:pose .85s var(--pose) calc(.1s + var(--k)*60ms) backwards}
+@keyframes pose{from{transform:translateY(-54px) rotate(5deg);opacity:0}35%{opacity:1}}
+
+/* rayons */
+.bloc{padding:clamp(56px,7.5vw,112px) var(--gut)}
+.mur{background:var(--rose)}
+.tete{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 60px;margin-bottom:clamp(28px,4vw,52px)}
+.tete>div{flex:1 1 440px;max-width:680px;display:grid;gap:14px}
+.cherche{flex:0 1 400px;position:relative;display:block}
+.cherche .i{position:absolute;inset-inline-start:18px;top:15px;pointer-events:none;color:var(--rouge-f)}
+.cherche input{-webkit-appearance:none;appearance:none;width:100%;height:52px;border:2px solid var(--vin);border-radius:99px;background:#fff;padding-inline:50px 18px;font-size:16px}
+.cherche input::placeholder{color:#7b4853;opacity:1}
+#rayonsG{display:grid;gap:44px 40px}
+.shelf{--H:178px;margin-inline:calc(var(--gut)*-1)}
+.shelf .row{padding-inline:calc(var(--gut) - 3px)}
+.sign{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-inline:var(--gut)}
+.sign>*{min-width:min-content}
+.sign h3{font-size:clamp(22px,2.1vw,29px);line-height:1.2}
+.sign span{flex:none;font-size:clamp(14.5px,1.2vw,16px);font-weight:500;color:var(--rouge-f)}
+.sign span:lang(fr){font-family:var(--titre);font-size:clamp(17px,1.4vw,19px);flex:0 20 auto;text-wrap:balance}
+@media(max-width:300px){.nav{column-gap:12px}.sign{flex-wrap:wrap}}
+@media(min-width:1280px){#rayonsG{grid-template-columns:1fr 1fr;gap:60px 44px}.shelf{--H:196px;margin:0;display:flex;flex-direction:column}.shelf .row{flex:1;padding-inline:3px}.shelf .sign{padding:0}.shelf .prod{flex-basis:112px}}
+.note{margin-top:36px;font-size:15px;max-width:46em}
+#vide{background:#fff;padding:28px;border-radius:5px;display:grid;gap:16px;justify-items:start}
+
+/* photos */
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:26px 14px}
+.photos figure:first-child{grid-column:1/-1}
+.photos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.photos figure:first-child img{aspect-ratio:4/5;object-position:50% 40%}
+.photos figcaption{font-size:15px;line-height:1.4;padding-top:10px}
+@media(min-width:980px){.photos{grid-template-columns:1.28fr 1fr 1fr;grid-template-rows:auto auto;gap:28px 32px}.photos figure:first-child{grid-column:1;grid-row:1/3;display:flex;flex-direction:column}.photos figure:first-child img{flex:1;height:0;min-height:0;aspect-ratio:auto}}
+.avis{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 48px;margin-top:clamp(44px,6vw,80px);padding-top:clamp(28px,3.4vw,44px);border-top:2px solid var(--rose-f)}
+.avis h3{font-size:clamp(27px,3vw,40px);line-height:1.15}
+.suivre{display:flex;flex-wrap:wrap;gap:4px 24px}
+.suivre a{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-weight:500;text-underline-offset:5px;text-decoration-color:var(--rose-f);text-decoration-thickness:2px}
+.suivre a:hover{text-decoration-color:var(--rouge)}
+
+/* espace pro */
+.pro{padding-bottom:0;display:grid;gap:clamp(30px,4vw,56px)}
+.pro .tete{margin:0}.pro .tete>.btns{flex:0 0 auto}
+.pro .row{--H:clamp(230px,27vw,380px);margin-inline:calc(var(--gut)*-1)}
+.pro .lab{background:var(--rose)}
+.pro .lab i{background:#fff}
+.pro .mis .lab i{background:var(--rouge)}
+.pro .prod{flex-basis:140px}
+.pro .prod:first-child{flex-basis:clamp(200px,24vw,330px)}
+.pro .im:after{background:radial-gradient(closest-side,rgba(58,0,16,.75),transparent)}
+
+/* nous trouver */
+.lieu{display:grid;gap:36px 64px}
+.lieu>div{display:grid;gap:26px;align-content:start}
+.lieu .etat{color:var(--rouge-f);font-size:18px}
+.lieu h2{font-size:clamp(32px,3.7vw,52px)}
+:lang(ar) .lieu h2{font-size:clamp(28px,3.2vw,44px)}
+table{border-collapse:collapse;width:100%;max-width:520px;font-size:17px}
+th,td{text-align:start;vertical-align:top;padding:14px 0;border-bottom:2px solid var(--rose-f);font-weight:400}
+th{padding-inline-end:20px;white-space:nowrap}
+tr.jour :is(th,td){font-weight:700}
+td span{display:inline-block;white-space:nowrap}
+@media(max-width:480px){:lang(ar) :is(th,td){display:block}:lang(ar) th{border:0;padding-bottom:0}:lang(ar) td{padding-top:2px}}
+@media(max-width:359px){td span{white-space:normal}}
+.carte{position:relative;min-height:380px;background:var(--rose)}
+.carte iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(min-width:980px){.lieu{grid-template-columns:1fr 1.1fr}.carte{min-height:560px}}
+
+footer{background:var(--vin);color:var(--rose);padding:clamp(48px,6vw,88px) var(--gut) calc(40px + env(safe-area-inset-bottom));display:grid;gap:40px;font-size:16px}
+footer .w{width:100%;height:auto;color:var(--rouge)}
+footer .cols{display:flex;flex-wrap:wrap;gap:28px 72px}
+footer .cols a{display:block;min-height:36px;padding:5px 0;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent)}
+footer .cols a:hover{text-decoration-color:currentColor}
+footer small{font-size:14px;line-height:1.55;max-width:62em}
+footer :focus-visible{outline-color:#fff}
+@media(min-width:980px){footer{grid-template-columns:auto 1fr;column-gap:80px}footer .w{grid-column:1/-1}footer small{justify-self:end;align-self:end;max-width:33em}}
+
+/* barre du bas, téléphone */
+.pouce{position:fixed;inset:auto 0 0;z-index:29;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;box-shadow:0 -1px 0 var(--rose-f),0 -10px 24px -14px rgba(110,0,22,.4);padding-bottom:env(safe-area-inset-bottom)}
+.pouce>*{position:relative;display:grid;justify-items:center;align-content:center;gap:2px;min-height:var(--bas);padding:0;border:0;background:none;font-size:14px;font-weight:600;line-height:1.5;text-decoration:none;color:var(--rouge-f)}
+.pouce b{position:absolute;top:5px;inset-inline-start:calc(50% + 6px);min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:#fff;color:var(--rouge);font-size:13px;line-height:20px;display:none}
+.pouce .plein{background:var(--rouge);color:#fff}.pouce .plein b{display:block}
+.pouce .plein:focus-visible{outline-color:#fff;outline-offset:-5px}
+@media(max-width:979px){footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))}}
+@media(min-width:980px){.pouce{display:none}}
+
+/* ma liste */
+dialog{border:0;padding:0;margin:0;color:inherit;background:#fff;max-width:none;max-height:none;position:fixed;inset:auto 0 0;width:100%;height:min(92dvh,760px);border-radius:14px 14px 0 0;translate:0 100%;transition:translate .38s cubic-bezier(.2,.9,.25,1),overlay .38s allow-discrete,display .38s allow-discrete}
+dialog[open]{translate:0 0;display:flex;flex-direction:column}
+@starting-style{dialog[open]{translate:0 100%}}
+dialog::backdrop{background:rgba(58,0,16,.55)}
+@media(min-width:680px){dialog{inset:0 0 0 auto;width:460px;height:100dvh;border-radius:0;translate:100% 0}[dir=rtl] dialog{inset:0 auto 0 0;translate:-100% 0}@starting-style{dialog[open]{translate:100% 0}[dir=rtl] dialog[open]{translate:-100% 0}}}
+[dir=rtl] dialog[open]{translate:0 0}
+.d-tete{display:flex;align-items:center;justify-content:space-between;padding:14px 12px 10px 24px}
+[dir=rtl] .d-tete{padding:14px 24px 10px 12px}
+.d-tete h2{font-size:32px}
+.rond{width:44px;height:44px;border:0;border-radius:50%;background:var(--rose);color:var(--rouge-f);display:grid;place-items:center;flex:none}
+.rond:hover{background:var(--rose-f)}
+.d-corps{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:4px 24px 24px;display:grid;gap:24px;align-content:start}
+.lignes li{display:grid;grid-template-columns:58px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:2px solid var(--rose)}
+.lignes img{height:62px;width:58px;object-fit:contain}
+.lignes p{line-height:1.35;font-size:15px}.lignes p b{display:block;font-size:16px}
+.qte{display:flex;align-items:center;gap:4px}.qte b{min-width:24px;text-align:center}
+.champ{display:grid;gap:8px}
+.champ>span,legend{font-weight:600;padding:0}
+.champ :is(input,textarea){width:100%;border:2px solid var(--rose-f);border-radius:5px;padding:12px 14px;font-size:16px;background:#fff;resize:vertical}
+.champ :is(input,textarea):focus{border-color:var(--rouge);outline:0}
+.champ ::placeholder{color:#7b4853;opacity:1}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+legend{margin-bottom:8px}
+.choix{display:flex;gap:12px;align-items:center;min-height:48px;padding:8px 14px;border:2px solid var(--rose-f);border-radius:5px;cursor:pointer}
+.choix:has(:checked){border-color:var(--rouge);background:#fff5f6}
+.choix input{accent-color:var(--rouge);width:20px;height:20px;margin:0;flex:none}
+.aide{font-size:15px}
+.d-pied{padding:14px 24px calc(18px + env(safe-area-inset-bottom));border-top:2px solid var(--rose)}
+.d-pied .btn{width:100%}
+.lignes:empty,.d-pied:has(>[hidden]){display:none}
+
+#toast{position:fixed;z-index:40;inset:auto 0 calc(80px + env(safe-area-inset-bottom));margin-inline:auto;width:max-content;max-width:calc(100% - 40px);background:var(--vin);color:#fff;font-weight:600;font-size:16px;padding:12px 20px;border-radius:99px;opacity:0;translate:0 14px;pointer-events:none;transition:opacity .25s,translate .25s}
+#toast.on{opacity:1;translate:0 0}
+@media(min-width:980px){#toast{bottom:32px}}
+.vol{position:fixed;z-index:50;pointer-events:none;object-fit:contain}
+.anime .shelf:not(.la) .im img,.anime .pro:not(.la) .im img{opacity:0}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="m" viewBox="0 0 2092 1456"><path fill="currentColor" fill-rule="evenodd" d="M2044 33C2042 35 2035 40 2029 45C2011 60 2001 67 1967 87C1953 95 1935 104 1923 108C1899 117 1887 121 1867 127C1846 133 1837 135 1831 135C1828 136 1824 136 1822 137C1792 146 1679 150 1597 145C1589 144 1574 144 1562 143C1552 142 1532 141 1520 140C1507 140 1482 138 1465 137C1448 136 1425 134 1414 133C1403 133 1387 132 1377 131C1367 130 1351 129 1340 128C1329 128 1316 127 1311 127C1306 127 1292 126 1280 125C1238 122 1171 124 1136 129C1129 129 1121 130 1118 131C1114 132 1108 133 1105 133C1102 134 1094 136 1088 138C1019 154 971 189 959 233C955 246 955 270 959 278C961 285 967 292 970 292C973 292 978 286 982 280C998 256 1028 240 1068 234C1088 231 1152 230 1155 233C1156 234 1156 254 1156 337C1157 440 1157 440 1159 450C1162 462 1162 479 1160 492C1156 510 1156 518 1156 630L1156 742 1159 745C1161 747 1164 748 1166 748C1169 749 1173 750 1177 751C1180 752 1186 754 1190 754C1225 763 1268 780 1303 797C1320 805 1321 804 1321 772C1321 746 1321 746 1329 746C1331 746 1392 746 1464 745C1536 744 1598 744 1602 743C1611 742 1622 737 1631 729C1644 719 1684 674 1686 668C1686 665 1684 661 1680 660C1679 660 1599 660 1502 661C1380 661 1325 661 1323 660C1320 659 1320 659 1321 448C1321 288 1321 236 1322 236C1324 235 1353 235 1409 237C1554 243 1721 244 1765 240C1790 238 1812 235 1832 230C1834 229 1838 228 1842 228C1845 227 1851 225 1855 224C1859 222 1865 220 1868 220C1901 210 1934 194 1984 159C1995 152 2021 126 2032 112C2051 86 2063 55 2059 40C2056 32 2050 29 2044 33M611 290C500 293 438 294 370 295C320 296 303 296 300 297C299 298 290 306 281 315C271 323 260 334 256 338C237 355 218 374 218 375C218 381 221 381 242 380C253 380 274 379 289 379C304 378 324 378 332 377C341 376 362 376 380 375C396 374 419 374 430 373C441 372 468 372 491 371C514 370 542 369 554 369C580 368 699 368 716 369C748 371 763 372 777 374C785 374 794 375 797 376C824 378 878 389 904 396C907 397 913 399 916 400C919 400 923 402 925 402C926 403 928 404 928 404C932 404 967 420 974 425C976 427 978 428 978 428C979 428 992 437 998 442C1014 455 1028 473 1038 495C1039 498 1040 500 1040 501C1040 502 1041 505 1042 508C1046 518 1046 549 1042 560C1027 604 994 639 920 689C915 692 907 698 901 702C891 710 873 722 819 758C747 807 749 805 753 810C756 814 755 814 828 815C868 815 905 815 913 816C921 816 934 817 943 818C966 819 985 822 1031 829C1040 831 1052 833 1064 836C1068 837 1074 839 1080 840C1084 841 1094 844 1102 846C1109 848 1118 851 1121 852C1149 859 1207 890 1232 909C1265 936 1297 975 1305 999C1306 1001 1307 1003 1307 1004C1308 1005 1312 1017 1315 1028C1331 1088 1313 1150 1266 1195C1242 1218 1220 1231 1180 1245C1169 1249 1156 1252 1126 1257C1076 1266 971 1266 933 1257C930 1256 927 1256 925 1256C923 1256 918 1255 914 1254C910 1253 904 1252 902 1252C900 1251 896 1250 894 1250C891 1249 885 1247 880 1245C876 1244 871 1242 870 1242C870 1242 868 1241 866 1240C863 1239 855 1235 847 1231C839 1227 832 1224 831 1224C824 1227 783 1264 775 1276C762 1294 766 1312 786 1324C800 1333 831 1336 869 1333C875 1332 886 1332 894 1332C901 1332 912 1332 916 1331C921 1330 931 1330 938 1329C950 1328 977 1325 991 1323C995 1322 1003 1321 1010 1320C1016 1320 1026 1318 1034 1317C1045 1315 1052 1314 1082 1308C1092 1306 1107 1303 1137 1295C1150 1292 1179 1283 1192 1278C1214 1270 1216 1269 1243 1256C1254 1251 1264 1246 1283 1234C1337 1202 1388 1154 1416 1112C1456 1047 1455 970 1414 908C1386 866 1336 826 1283 802C1251 788 1224 778 1196 770C1191 769 1183 767 1178 765C1169 762 1142 757 1122 754C1114 753 1104 751 1099 750C1094 750 1088 749 1084 748C1081 748 1074 747 1069 746C1045 743 994 739 944 738C937 737 931 737 931 737C929 737 930 733 932 732C935 732 949 722 960 713C964 709 975 702 982 696C996 686 1004 679 1024 662C1030 658 1038 650 1044 646C1070 624 1116 575 1129 554C1144 530 1151 510 1154 480C1157 454 1148 420 1132 400C1130 397 1127 393 1126 391C1121 385 1106 371 1100 366C1078 352 1055 340 1035 332C1017 324 1015 324 1014 324C1013 324 1011 323 1009 322C1007 321 1004 320 1004 320C1003 320 999 319 996 318C977 312 965 309 954 307C949 307 943 306 940 305C930 303 916 301 908 300C902 299 898 299 897 298C893 297 857 294 835 292C775 289 723 288 611 290M248 407C245 411 242 419 237 438C231 464 228 483 226 522C226 540 224 542 219 536C215 532 211 534 198 544C162 575 138 619 131 666C128 692 127 710 129 730C133 766 119 790 78 816C44 838 31 858 38 878C41 888 45 893 62 910C80 928 81 930 72 942C60 962 57 980 63 998C65 1001 66 1006 67 1008C69 1013 76 1024 80 1030C87 1040 89 1048 86 1059C80 1077 80 1080 80 1090C80 1119 96 1146 121 1159C142 1171 166 1174 210 1170C258 1165 296 1166 316 1170C358 1181 382 1198 412 1239C422 1251 424 1253 426 1251C432 1246 430 1222 422 1206C413 1189 385 1161 369 1152C367 1151 365 1150 364 1149C359 1146 345 1140 340 1139C338 1139 335 1138 334 1137C332 1137 330 1136 328 1136C326 1136 323 1135 321 1134C307 1130 278 1128 250 1130C182 1136 163 1135 146 1124C128 1113 121 1086 130 1062C137 1044 135 1030 121 1015C113 1005 112 1002 119 993C124 986 124 985 116 977C105 967 105 964 119 951C138 932 137 921 112 900C90 882 85 874 87 866C90 857 91 856 124 833C141 822 156 805 163 789C166 784 168 779 168 779C168 778 169 775 170 772C174 759 175 750 176 714C176 685 177 677 178 670C184 646 186 639 190 626C194 613 204 589 206 586C208 584 221 558 221 556C222 554 222 554 224 554C225 554 226 556 226 570C227 591 228 601 232 620C234 629 237 641 238 646C240 656 244 668 248 680C250 684 252 689 252 691C253 693 254 695 255 696C255 698 256 699 256 700C256 702 257 704 262 716C263 718 266 724 268 730C275 746 290 775 300 793C302 796 305 802 306 805C308 807 310 811 311 813C312 815 316 820 318 825C326 837 362 892 376 912C396 941 418 974 421 980C422 981 426 989 431 997C509 1122 498 1226 397 1327C371 1352 349 1371 323 1388C306 1399 293 1406 271 1417C249 1428 246 1430 250 1435C254 1440 284 1439 306 1432C311 1431 317 1429 320 1428C323 1428 326 1426 326 1426C327 1426 329 1425 330 1424C333 1424 340 1421 349 1418C351 1417 357 1415 360 1413C364 1412 369 1410 371 1409C373 1408 376 1407 378 1406C395 1399 427 1382 453 1366C586 1283 641 1190 628 1068C622 1024 604 975 578 936C571 925 569 921 573 923C576 925 595 946 604 958C612 969 622 983 625 988C644 1017 658 1042 669 1068C671 1071 673 1075 674 1076C674 1078 675 1079 675 1080C675 1081 676 1083 676 1084C682 1096 695 1141 697 1157C698 1161 698 1168 699 1172C703 1198 698 1253 690 1283C688 1289 689 1292 692 1295C696 1300 699 1299 711 1284C728 1262 738 1245 745 1224C747 1219 749 1212 750 1209C751 1206 752 1202 752 1201C752 1200 753 1197 753 1194C759 1177 759 1169 759 1139C759 1120 759 1109 758 1106C757 1104 756 1097 755 1092C753 1074 750 1064 743 1044C739 1032 738 1029 728 1012C706 969 686 943 650 905C637 892 634 889 637 889C642 889 698 939 714 958C732 981 748 1006 758 1028C760 1034 763 1041 766 1046C766 1047 767 1050 768 1052C768 1054 770 1059 771 1062C787 1109 784 1198 764 1235C760 1244 766 1255 774 1250C799 1233 825 1202 834 1178C835 1176 838 1171 840 1168C843 1160 846 1153 847 1148C848 1145 849 1141 850 1138C850 1135 852 1129 852 1124C852 1119 853 1112 854 1109C855 1102 855 1072 854 1066C853 1064 852 1058 852 1052C851 1045 850 1038 850 1035C849 1032 848 1027 848 1025C847 1022 846 1018 846 1016C845 1014 842 1006 840 1000C835 982 818 945 811 934C809 932 807 928 805 925C803 922 800 917 798 914C796 911 793 907 792 906C776 882 730 831 703 808C699 804 690 797 684 791C644 756 578 705 526 670C520 666 513 661 510 660C508 658 498 651 489 644C408 588 357 542 311 484C303 475 295 464 292 460C290 457 285 449 280 442C276 435 270 425 267 420C257 403 253 400 248 407M204 785C200 786 193 789 180 796C173 800 174 802 181 806C184 807 190 811 194 813C221 831 253 834 273 822C281 817 296 804 296 801C298 797 296 797 282 796C268 796 255 794 234 788C220 785 212 784 204 785M1313 1236C1312 1237 1307 1240 1302 1242C1292 1248 1290 1249 1270 1260C1261 1265 1253 1270 1252 1270C1252 1270 1241 1276 1229 1282C1216 1289 1205 1294 1204 1295C1203 1295 1199 1297 1196 1299C1172 1310 1174 1306 1174 1341C1175 1371 1175 1373 1180 1375C1182 1376 1184 1376 1187 1374C1190 1373 1195 1371 1198 1370C1217 1362 1247 1346 1275 1328C1278 1326 1280 1325 1281 1324C1284 1323 1303 1310 1309 1305C1321 1295 1323 1291 1325 1277C1329 1247 1328 1239 1321 1236C1317 1234 1317 1234 1313 1236"/></symbol>
+<symbol id="w" viewBox="0 0 4336 568"><path fill="currentColor" fill-rule="evenodd" d="M3738 28C3730 28 3722 29 3721 30C3720 31 3716 32 3712 32C3708 33 3704 34 3702 35C3701 35 3696 37 3691 38C3644 53 3595 96 3569 144C3547 183 3538 212 3532 253C3518 344 3535 426 3577 479C3601 508 3646 538 3673 543C3675 544 3679 545 3682 545C3701 551 3748 553 3772 550C3778 549 3785 548 3789 547C3792 547 3798 546 3801 546C3826 542 3842 541 3874 540C3904 540 3906 540 3908 538C3909 537 3909 531 3909 513C3909 500 3909 466 3910 437L3910 384 3906 380C3899 374 3891 376 3885 388C3884 392 3880 399 3878 402C3876 406 3873 411 3872 412C3872 414 3869 419 3866 422C3864 426 3861 431 3860 432C3854 443 3840 463 3830 475C3790 522 3745 532 3712 499C3704 491 3700 484 3690 465C3682 447 3674 410 3670 368C3665 323 3668 230 3674 194C3674 191 3675 185 3676 180C3678 168 3686 135 3690 128C3690 126 3691 123 3692 122C3692 119 3694 115 3698 106C3699 103 3700 101 3700 101C3700 100 3701 99 3702 97C3703 96 3706 91 3708 87C3726 61 3757 51 3781 63C3793 69 3807 82 3817 96C3826 110 3830 116 3832 120C3843 140 3852 160 3866 187C3874 203 3879 207 3888 203C3895 200 3895 203 3895 127C3895 59 3894 53 3891 50C3890 48 3889 48 3878 46C3870 45 3863 43 3844 39C3834 36 3821 34 3815 33C3811 32 3806 31 3802 30C3796 29 3762 27 3754 27C3753 27 3745 28 3738 28M1056 32C1052 35 1051 37 1049 42C1047 48 1044 56 1041 63C1041 65 1038 72 1035 78C1025 101 1023 106 1019 118C1013 134 1002 161 1000 164C1000 166 998 171 996 174C995 178 993 182 992 183C992 184 991 186 991 187C991 188 989 192 988 196C982 208 972 235 963 258C954 280 948 293 942 310C939 316 935 324 933 330C932 334 928 343 926 350C918 367 912 383 902 406C898 419 893 430 893 431C892 432 888 443 883 454C868 493 864 499 856 506C852 510 841 516 838 516C828 516 822 531 829 538C832 541 832 541 887 541L942 540 945 537C952 530 947 520 936 516C908 509 905 501 915 471C929 433 939 409 942 407C946 406 1063 403 1066 405C1069 406 1069 407 1073 417C1076 424 1079 431 1082 436C1082 437 1084 441 1085 444C1087 449 1089 455 1093 464C1102 486 1104 491 1104 496C1104 506 1093 514 1077 516C1063 518 1057 526 1062 535C1065 541 1058 541 1182 541C1295 540 1295 540 1297 538C1305 531 1300 519 1287 516C1278 514 1267 506 1264 500C1263 499 1262 497 1261 496C1258 490 1240 447 1235 434C1235 432 1234 429 1233 428C1231 425 1228 417 1228 416C1228 415 1227 413 1226 411C1223 404 1216 386 1213 380C1212 376 1210 373 1210 372C1210 372 1205 360 1199 347C1194 334 1188 320 1187 316C1185 313 1184 309 1183 308C1183 307 1182 305 1182 304C1182 304 1180 299 1178 294C1175 289 1173 284 1173 284C1172 283 1172 282 1172 281C1172 280 1171 278 1170 276C1170 275 1167 268 1164 262C1162 256 1159 248 1157 246C1156 243 1153 236 1151 230C1149 223 1145 214 1143 210C1141 204 1138 198 1137 194C1136 191 1134 187 1133 186C1133 184 1132 182 1132 182C1132 181 1131 179 1130 178C1130 176 1128 173 1127 170C1127 168 1125 163 1124 160C1122 156 1120 150 1119 148C1118 145 1115 137 1113 130C1110 124 1105 110 1102 100C1093 76 1087 62 1085 56C1084 54 1083 52 1083 51C1083 50 1078 38 1076 35C1072 28 1063 27 1056 32M3321 31C3318 33 3314 38 3312 44C3307 54 3302 69 3299 76C3297 80 3294 88 3291 94C3289 100 3284 113 3280 123C3276 133 3272 143 3271 146C3267 155 3255 185 3249 200C3246 208 3243 215 3242 216C3242 218 3241 219 3241 220C3241 220 3240 224 3238 227C3232 240 3227 254 3220 270C3216 283 3212 292 3205 307C3203 312 3200 320 3198 324C3196 329 3194 334 3194 334C3193 335 3193 336 3193 337C3193 338 3192 341 3190 344C3189 346 3188 349 3188 350C3188 351 3187 352 3186 353C3186 354 3185 356 3185 357C3185 358 3184 360 3183 362C3182 364 3180 369 3179 372C3172 390 3164 412 3162 414C3162 416 3160 419 3160 422C3159 424 3157 429 3155 433C3153 437 3151 444 3149 448C3148 451 3146 455 3146 455C3145 456 3145 457 3145 458C3145 459 3144 461 3143 463C3142 466 3140 471 3138 475C3126 503 3121 508 3097 518C3088 522 3085 532 3092 538C3095 541 3095 541 3149 541C3206 541 3206 541 3209 536C3214 528 3206 516 3196 516C3188 516 3176 506 3174 499C3172 490 3176 472 3187 448C3188 446 3189 444 3189 443C3189 442 3189 441 3190 440C3190 440 3191 438 3192 436C3194 428 3202 409 3204 408C3206 405 3326 403 3331 406C3332 407 3344 434 3352 452C3354 458 3358 470 3361 478C3369 496 3369 500 3361 507C3357 511 3351 514 3339 516C3330 518 3326 521 3324 527C3322 532 3325 538 3329 540C3332 541 3554 542 3559 540C3564 538 3567 530 3563 524C3562 521 3554 516 3551 516C3548 516 3537 510 3533 507C3530 504 3528 500 3524 492C3517 478 3516 478 3495 422C3489 407 3474 372 3472 366C3471 364 3469 360 3468 357C3463 344 3438 283 3431 266C3427 256 3421 241 3418 233C3415 225 3410 213 3407 206C3404 198 3400 189 3399 185C3397 181 3391 164 3384 147C3377 130 3369 110 3366 102C3364 94 3359 84 3357 79C3355 74 3351 64 3348 58C3340 37 3340 35 3336 32C3332 28 3326 28 3321 31M204 33C204 34 167 34 122 35C35 36 38 36 36 42C33 48 38 53 51 56C62 58 67 61 71 69C74 74 74 61 73 219C72 288 72 379 71 421C71 504 71 500 65 507C60 512 45 518 37 518C37 518 35 520 33 522C27 527 28 537 34 539C40 542 292 540 303 538C305 537 311 536 316 536C321 536 327 534 330 534C348 528 355 526 358 525C359 525 364 523 368 521C396 510 424 489 437 468C449 450 453 442 456 429C456 426 457 422 458 421C458 419 459 412 460 405C466 342 429 293 359 270C351 268 344 266 342 266C337 266 335 260 341 260C377 252 418 219 429 186C451 124 411 63 334 42C330 40 325 39 322 38C320 38 313 36 307 36C302 35 295 34 292 34C286 33 205 32 204 33M1272 39C1266 46 1271 54 1282 57C1297 60 1305 65 1309 74C1311 80 1311 80 1311 184C1311 241 1311 311 1310 340C1310 392 1311 426 1313 436C1314 438 1315 442 1316 446C1316 449 1318 453 1318 454C1319 456 1320 458 1320 459C1320 460 1322 464 1326 472C1335 489 1352 507 1372 520C1380 525 1400 536 1402 536C1402 536 1405 537 1408 538C1438 550 1508 556 1539 549C1592 537 1628 504 1642 458C1644 452 1646 447 1646 446C1646 445 1648 438 1650 431C1653 416 1652 429 1654 251C1656 77 1656 81 1660 75C1665 68 1674 62 1684 58C1700 54 1704 47 1696 39C1692 34 1581 34 1577 39C1570 47 1574 54 1591 59C1605 63 1612 68 1617 77C1619 81 1619 64 1618 256C1617 415 1617 416 1611 439C1604 468 1592 485 1572 499C1538 522 1489 517 1466 488C1460 480 1453 468 1452 462C1452 460 1450 456 1450 453C1447 444 1447 422 1448 248C1449 80 1449 80 1451 76C1456 66 1462 62 1476 58C1492 53 1497 45 1487 37C1486 36 1463 36 1380 36L1274 36 1272 39M1720 38C1719 40 1719 43 1719 49C1719 54 1718 71 1718 86C1717 100 1716 124 1715 137C1714 150 1713 167 1713 173C1711 192 1711 192 1715 196C1725 207 1732 203 1742 182C1755 153 1772 122 1783 108C1797 89 1819 73 1831 73C1838 73 1837 68 1837 162C1834 494 1834 490 1832 495C1828 507 1821 512 1802 516C1787 520 1781 529 1789 537L1792 540 1903 540C1964 540 2015 540 2016 540C2019 539 2023 533 2023 530C2023 523 2017 519 2004 516C1990 513 1983 508 1978 500C1976 494 1976 494 1975 285C1975 136 1975 75 1976 74C1980 67 2003 78 2018 93C2032 108 2052 138 2062 159C2073 182 2075 187 2076 190C2080 203 2094 205 2101 195C2103 191 2103 191 2102 179C2101 173 2100 147 2100 123C2099 98 2098 74 2098 69C2097 64 2097 55 2097 50C2097 45 2096 39 2096 38C2094 35 1723 35 1720 38M2113 38C2112 39 2110 42 2110 44C2108 51 2110 54 2122 60C2136 67 2141 73 2152 95C2157 105 2163 116 2166 120C2168 125 2171 130 2172 133C2174 135 2177 142 2180 148C2183 154 2187 161 2189 164C2191 168 2194 173 2195 176C2197 179 2201 186 2204 192C2207 198 2210 203 2210 204C2210 204 2216 215 2222 227C2228 239 2235 252 2236 254C2238 257 2243 268 2249 278L2258 296 2258 392C2257 490 2257 494 2253 501C2249 508 2238 514 2224 517C2212 519 2206 526 2211 535C2214 541 2207 541 2328 541C2450 541 2442 541 2445 535C2450 525 2444 518 2430 516C2411 513 2402 506 2399 493C2398 489 2398 458 2398 382L2398 276 2408 258C2414 249 2421 236 2425 230C2429 224 2434 215 2436 211C2438 207 2450 187 2461 167C2472 147 2486 122 2492 112C2512 76 2521 66 2542 59C2555 55 2560 49 2556 41C2554 36 2554 36 2490 36C2431 36 2431 36 2428 39C2424 43 2424 48 2427 52C2430 56 2432 56 2442 59C2452 62 2458 66 2461 73C2466 82 2465 87 2448 116C2446 120 2444 124 2444 124C2444 125 2430 148 2414 177C2398 206 2384 230 2384 231C2384 234 2378 236 2376 233C2376 232 2372 225 2368 218C2359 202 2355 194 2344 172C2339 163 2333 152 2330 148C2328 143 2324 135 2321 130C2318 126 2314 117 2311 112C2299 91 2296 81 2298 74C2301 68 2306 62 2313 60C2332 55 2330 56 2334 52C2337 48 2337 43 2333 39L2330 36 2222 36C2120 36 2114 36 2113 38M2801 37C2798 38 2796 42 2796 46C2796 51 2800 55 2809 57C2822 60 2828 64 2833 71C2836 77 2836 486 2833 495C2829 507 2820 513 2806 517C2794 519 2789 523 2789 530C2789 533 2792 538 2795 540C2798 541 3010 541 3014 540C3019 538 3020 535 3020 530C3020 521 3016 518 3003 516C2986 513 2978 506 2975 494C2974 488 2973 344 2974 311C2974 289 2974 289 2985 290C3019 290 3046 312 3066 355C3069 362 3073 370 3073 371C3076 378 3088 379 3094 374C3096 372 3097 322 3097 228C3096 174 3097 176 3090 174C3082 170 3075 174 3070 188C3058 220 3034 246 3007 256C2996 259 2978 260 2976 257C2974 255 2973 76 2975 69C2977 63 2981 62 2998 62C3040 62 3062 74 3088 114C3104 137 3108 145 3123 177C3131 193 3134 196 3141 196C3144 195 3146 194 3149 192L3152 188 3152 114C3151 51 3151 39 3150 38C3148 36 2806 35 2801 37M3938 37C3931 42 3935 54 3946 56C3968 62 3970 67 3969 102C3969 114 3968 208 3968 309C3967 491 3967 494 3965 499C3961 509 3954 514 3941 516C3929 518 3924 522 3924 530C3924 534 3924 536 3927 538L3930 541 4111 541C4270 540 4292 540 4293 539C4296 536 4300 349 4297 344C4294 337 4285 336 4279 341C4277 342 4272 352 4266 363C4237 419 4196 475 4168 496C4145 513 4111 520 4107 508C4105 503 4106 294 4108 292C4114 286 4141 292 4157 302C4174 314 4195 342 4201 363C4205 376 4214 381 4222 376C4228 373 4228 377 4228 292C4227 249 4228 207 4228 198C4229 176 4227 172 4214 173C4210 173 4206 178 4203 185C4190 223 4160 252 4130 258C4121 260 4110 259 4108 257C4106 255 4106 72 4108 68C4111 63 4116 62 4136 62C4174 63 4192 74 4218 109C4233 128 4241 143 4256 176C4262 190 4264 192 4268 194C4272 197 4279 196 4282 194C4288 190 4288 188 4287 164C4285 120 4283 50 4283 44C4283 39 4283 38 4281 37C4279 36 3940 36 3938 37M475 38C471 38 470 39 468 41C463 47 468 54 481 58C489 61 496 66 499 71C500 74 500 164 499 254C498 289 498 342 498 372C496 484 496 496 494 500C489 509 482 514 469 516C459 518 452 523 452 530C452 533 456 539 458 540C462 542 814 541 816 539C818 537 819 490 821 373C822 342 822 340 814 338C805 336 801 340 791 359C778 386 778 384 763 408C730 461 706 488 678 504C661 514 635 517 632 510C630 505 632 293 634 291C638 287 661 290 673 296C694 307 716 336 727 366C730 374 732 376 740 377C746 377 746 377 749 374L753 370 753 296C753 256 753 213 754 202C754 176 753 173 742 173C734 173 732 175 726 191C709 231 678 257 646 259C630 259 632 272 632 164C633 74 633 74 636 70C644 56 682 58 707 73C721 81 739 101 750 120C752 123 755 128 757 130C760 135 766 147 781 179C791 199 796 203 806 198C814 194 813 200 814 97C815 41 815 39 813 38C812 37 486 37 475 38M210 60C201 62 200 65 200 82C200 177 200 247 202 249C207 258 234 257 255 247C289 231 307 177 296 124C290 96 268 70 244 62C236 60 216 58 210 60M1000 249C1000 250 998 256 996 261C991 276 986 288 985 291C985 292 982 299 979 306C976 314 972 324 970 329C969 334 965 343 962 350C960 356 957 363 957 364C954 370 953 370 1005 370C1056 369 1054 370 1052 363C1050 359 1048 354 1044 342C1043 340 1042 337 1041 336C1038 330 1031 314 1024 296C1021 287 1016 276 1015 272C1009 259 1007 254 1006 250C1005 247 1001 246 1000 249M3265 249C3264 250 3257 267 3251 284C3248 293 3244 302 3243 304C3242 307 3240 312 3238 316C3237 320 3235 324 3234 325C3234 326 3233 328 3233 329C3233 330 3231 334 3229 339C3227 344 3225 349 3224 351C3224 353 3223 356 3221 359C3219 364 3218 367 3220 369C3223 371 3313 370 3314 368C3315 366 3311 354 3303 334C3301 329 3297 321 3295 316C3294 311 3292 307 3291 306C3290 304 3281 281 3281 280C3281 280 3280 278 3279 276C3278 273 3276 268 3274 264C3270 251 3266 246 3265 249M212 284C199 285 200 273 200 396C200 514 200 506 206 511C214 517 252 513 268 504C290 492 312 460 316 436C316 433 317 427 318 423C320 412 319 375 316 362C313 348 311 344 305 329C296 309 274 291 254 286C246 284 225 283 212 284"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.1-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.200s1 2.500 1.100 2.700c.1.2 1.900 2.900 4.600 4.100 1.700.7 2.400.8 3.200.7.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.300-.2-.500-.3Z"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h3.500l1.800 4.800-2.300 1.700a13 13 0 0 0 6.500 6.500l1.700-2.300L21 15.500V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21.500s7-6.300 7-11.500a7 7 0 1 0-14 0c0 5.200 7 11.500 7 11.500Z"/><circle cx="12" cy="10" r="2.500"/></g></symbol>
+<symbol id="li" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m3 6 1.500 1.500L7 5m-4 7.500L4.500 14 7 11.500M3 19l1.500 1.500L7 18m4-11.500h10M11 13h10m-10 6.500h10"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M12 4v16M4 12h16"/></symbol>
+<symbol id="moins" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M4 12h16"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="loupe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></g></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r=".7" fill="currentColor"/></g></symbol>
+<symbol id="tt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="M13.500 3v12.200a3.800 3.800 0 1 1-3.800-3.800M13.500 3a5.500 5.500 0 0 0 5.500 5.300"/></symbol>
+<symbol id="fb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" stroke-linecap="round" d="M16.500 3H14a4 4 0 0 0-4 4v14M6.500 12H15"/></symbol>
+</defs></svg>
+
+<a class="skip" href="#rayons" data-t="skip">Aller aux rayons</a>
+<aside id="maquette"><span data-t="maq">Proposition de site pour Beauty Face. Maquette non officielle.</span><button type="button" aria-label="Fermer ce message" data-al="fermer"><svg class="i"><use href="#x"/></svg></button></aside>
+
+<header class="nav sur-rouge">
+<a class="logo" href="#top" aria-label="Beauty Face"><svg class="m"><use href="#m"/></svg><svg class="w"><use href="#w"/></svg></a>
+<nav aria-label="Menu" data-al="menu"><ul>
+<li><a href="#rayons" data-t="n1">Rayons</a></li><li><a href="#photos" data-t="n2">En magasin</a></li><li><a href="#pro" data-t="n3">Espace pro</a></li><li><a href="#trouver" data-t="n4">Adresse et horaires</a></li>
+</ul></nav>
+<div class="fin"><button class="langue" id="langue" type="button" lang="ar">العربية</button>
+<button class="liste-b" data-liste type="button" aria-haspopup="dialog"><svg class="i"><use href="#li"/></svg><span data-t="liste">Ma liste</span><b data-nb>0</b></button></div>
+</header>
+
+<main id="top">
+<section class="hero sur-rouge">
+<div class="mots">
+<h1 data-t="h1">À Dakhla, la beauté ferme à minuit.</h1>
+<div class="bas">
+<div class="dit"><p data-t="sub">Soins, maquillage, parfums, coiffure et matériel pro&nbsp;: douze rayons au boulevard Ahmed Bahnini, en face des assurances AXA.</p><p class="etat" data-etat></p></div>
+<div class="btns"><a class="btn blanc" href="#rayons" data-t="voir">Voir les rayons</a><a class="btn trait" data-wa="hello" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span data-t="ecrire">Écrire sur WhatsApp</span></a></div>
+</div></div>
+<ul class="row" id="heroR" aria-label="Les douze rayons" data-al="douze"></ul>
+</section>
+
+<section class="bloc mur" id="rayons">
+<div class="tete"><div><h2 data-t="r.h">Faites le tour des rayons</h2>
+<p data-t="r.p">Touchez un produit pour l'ajouter à votre liste, puis envoyez-la sur WhatsApp. La boutique vous répond avec le prix et la disponibilité.</p></div>
+<label class="cherche"><span class="sr" data-t="r.s">Chercher un produit ou une marque</span><svg class="i"><use href="#loupe"/></svg><input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="CeraVe, mascara, tondeuse…" data-ph="r.ph"></label></div>
+<div id="rayonsG"></div>
+<div id="vide" hidden><p id="videT"></p><a class="btn rouge" id="videA" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span data-t="r.ask">Demander à la boutique</span></a></div>
+<p class="sr" id="nbRes" role="status"></p>
+<p class="note" data-t="r.note">Photos d'illustration&nbsp;: les produits et les formats en magasin peuvent changer. Les prix affichés viennent de l'Instagram de la boutique (novembre et décembre 2026) et sont à confirmer.</p>
+<noscript><p class="note">Pour voir les rayons, activez JavaScript, ou écrivez à la boutique sur WhatsApp au 06 23 42 43 53.</p></noscript>
+</section>
+
+<section class="bloc" id="photos">
+<div class="tete"><div><h2 data-t="p.h">Photographié en magasin</h2><p data-t="p.p">De vraies photos, prises par la boutique et publiées sur Google et Instagram.</p></div></div>
+<div class="photos">
+<figure><img src="img/photos/magasin.webp" width="1100" height="1467" loading="lazy" alt="Une main tient une boîte de dentifrice Marvis devant des étagères pleines de shampoings, de crèmes et de parfums"><figcaption data-t="p.1">Un dentifrice Marvis au comptoir, et le mur de soins derrière</figcaption></figure>
+<figure><img src="img/photos/bolireine.webp" width="361" height="474" loading="lazy" alt="Flacons roses et bleus de crème Bolireine alignés sur une étagère"><figcaption data-t="p.2">Crèmes Bolireine pour cheveux bouclés</figcaption></figure>
+<figure><img src="img/photos/9pm.webp" width="361" height="474" loading="lazy" alt="Deux boîtes noires du parfum 9 PM d'Afnan posées sur des cartons"><figcaption data-t="p.3">Parfum 9 PM d'Afnan, à l'ouverture des cartons</figcaption></figure>
+<figure><img src="img/photos/montre.webp" width="800" height="830" loading="lazy" alt="Montre femme à bracelet brun dans un écrin rouge"><figcaption data-t="p.4">Montre femme dans son écrin</figcaption></figure>
+<figure><img src="img/photos/chauffe-cire.webp" width="800" height="896" loading="lazy" alt="Deux boîtes bleues de chauffe-cire Pro-Wax 100 empilées"><figcaption data-t="p.5">Chauffe-cire Pro-Wax 100, pour les instituts</figcaption></figure>
+</div>
+<div class="avis"><h3 data-t="a.h">5,0 sur Google, 38 avis</h3>
+<div class="btns"><a class="btn rouge" href="https://search.google.com/local/reviews?placeid=ChIJcyyzVQBJIgwR8cKHzmrON5s" target="_blank" rel="noopener" data-t="a.1">Lire les avis</a><a class="btn trait" href="https://search.google.com/local/writereview?placeid=ChIJcyyzVQBJIgwR8cKHzmrON5s" target="_blank" rel="noopener" data-t="a.2">Laisser un avis</a></div>
+<div class="suivre"><a href="https://www.instagram.com/beau_tyface24" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg>Instagram</a><a href="https://www.tiktok.com/@usertsrlgioi82" target="_blank" rel="noopener"><svg class="i"><use href="#tt"/></svg>TikTok</a><a href="https://www.facebook.com/share/1CyJiC2s5H/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg>Facebook</a></div></div>
+</section>
+
+<section class="bloc pro sur-rouge" id="pro">
+<div class="tete"><div><h2 data-t="b.h">Vous tenez un salon&nbsp;? Équipez-le ici.</h2><p data-t="b.p">Fauteuils, tondeuses, sèche-cheveux, brosses et chauffe-cire pour barbiers, coiffeurs et instituts. Dites ce qu'il vous faut, la boutique vous répond avec un prix.</p></div>
+<div class="btns"><a class="btn blanc" data-wa="pro" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span data-t="b.a">Demander un devis</span></a></div></div>
+<ul class="row" id="proR" aria-label="Matériel professionnel" data-al="materiel"></ul>
+</section>
+
+<section class="bloc lieu" id="trouver">
+<div><h2 data-t="l.h">Boulevard Ahmed Bahnini, en face des assurances AXA</h2>
+<p data-t="l.p">2, boulevard Ahmed Bahnini, Massira 2, 73000 Dakhla</p>
+<p class="etat" data-etat></p>
+<table><caption class="sr" data-t="l.c">Horaires d'ouverture</caption><tbody>
+<tr id="sem"><th scope="row" data-t="l.1">Lundi au samedi</th><td data-t="l.2"><span>11h à 16h,</span> <span>puis 17h30 à minuit</span></td></tr>
+<tr id="dim"><th scope="row" data-t="l.3">Dimanche</th><td data-t="l.4">18h à minuit</td></tr></tbody></table>
+<div class="btns"><a class="btn rouge" data-itin target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span data-t="itin">Itinéraire</span></a><a class="btn trait" href="tel:+212623424353"><svg class="i"><use href="#tel"/></svg><span dir="ltr">06 23 42 43 53</span></a></div></div>
+<div class="carte"><iframe title="Carte : Beauty Face, boulevard Ahmed Bahnini, Dakhla" data-ti="l.m" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Beauty+Face+Produits+Cosm%C3%A9tiques,+Dakhla&ll=23.6891378,-15.9421758&z=17&hl=fr&output=embed"></iframe></div>
+</section>
+</main>
+
+<footer>
+<svg class="w" viewBox="0 0 4336 568" role="img" aria-label="Beauty Face"><use href="#w"/></svg>
+<div class="cols">
+<div><a href="#rayons" data-t="n1">Rayons</a><a href="#photos" data-t="n2">En magasin</a><a href="#pro" data-t="n3">Espace pro</a><a href="#trouver" data-t="n4">Adresse et horaires</a></div>
+<div><a href="tel:+212623424353"><span dir="ltr">06 23 42 43 53</span></a><a data-wa="hello" target="_blank" rel="noopener">WhatsApp</a><a data-itin target="_blank" rel="noopener" data-t="itin">Itinéraire</a></div>
+<div><a href="https://www.instagram.com/beau_tyface24" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@usertsrlgioi82" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/share/1CyJiC2s5H/" target="_blank" rel="noopener">Facebook</a></div>
+</div>
+<small data-t="f.s">Les marques citées appartiennent à leurs propriétaires. Votre liste reste sur votre appareil, ce site n'enregistre rien. La carte est fournie par Google Maps.</small>
+</footer>
+
+<nav class="pouce" aria-label="Contact rapide" data-al="contact"><a href="tel:+212623424353"><svg class="i"><use href="#tel"/></svg><span data-t="appeler">Appeler</span></a><a data-wa="hello" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span>WhatsApp</span></a><a data-itin target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span data-t="itin">Itinéraire</span></a><button data-liste type="button" aria-haspopup="dialog"><svg class="i"><use href="#li"/></svg><span data-t="liste">Ma liste</span><b data-nb>0</b></button></nav>
+
+<dialog id="d" aria-labelledby="dT">
+<div class="d-tete"><h2 id="dT" data-t="liste">Ma liste</h2><button class="rond" id="ferme" type="button" aria-label="Fermer" data-al="fermerL"><svg class="i"><use href="#x"/></svg></button></div>
+<div class="d-corps">
+<p id="rien" data-t="d.0">Votre liste est vide. Touchez un produit dans les rayons, ou écrivez ici ce que vous cherchez.</p>
+<ul class="lignes" id="lignes"></ul>
+<label class="champ"><span data-t="d.1">Un autre produit&nbsp;?</span><textarea id="autre" rows="2" maxlength="400" placeholder="Marque, teinte, format…" data-ph="d.2"></textarea></label>
+<fieldset><legend data-t="d.3">Comment voulez-vous le récupérer&nbsp;?</legend>
+<label class="choix"><input type="radio" name="mode" value="shop" checked><span data-t="d.4">Je passe en boutique</span></label>
+<label class="choix"><input type="radio" name="mode" value="liv"><span data-t="d.5">Je demande une livraison</span></label>
+<p class="aide" id="aide" data-t="d.6" hidden>La boutique vous dira si c'est possible, et à quel prix.</p></fieldset>
+<label class="champ"><span data-t="d.7">Votre prénom (facultatif)</span><input id="nom" type="text" maxlength="60" autocomplete="given-name"></label>
+</div>
+<div class="d-pied"><a class="btn rouge" id="envoi" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span data-t="d.8">Envoyer sur WhatsApp</span></a></div>
+</dialog>
+<div id="toast" role="status"></div>
+
+<script src="motion.js" defer></script>
+<script>
+/* ---------- Produits : une ligne par article.
+   [image, taille sur l'étagère (1 = la plus haute), nom, description FR, description AR, prix en DH si connu] */
+const RAYONS = [
+['para', 'Parapharmacie', 'بارافارماسي', [
+  ['para-avene-mineral-spf50', .8, 'Avène', 'Crème minérale SPF 50+', 'كريم معدني واقٍ من الشمس'],
+  ['para-cerave-creme-visage', .86, 'CeraVe', 'Crème hydratante visage', 'كريم مرطب للوجه'],
+  ['para-uriage-hyseac', .88, 'Uriage', 'Hyséac, peaux grasses', 'هيسياك للبشرة الدهنية'],
+  ['para-eucerin-pigment-control', .84, 'Eucerin', 'Pigment Control SPF 50+', 'واقي شمس ضد التصبغات']]],
+['visage', 'Soins du visage', 'العناية بالوجه', [
+  ['visage-cerave-cleanser', 1, 'CeraVe', 'Nettoyant crème-mousse', 'غسول كريمي رغوي'],
+  ['visage-arencia', .7, 'Arencia', 'Vitamin C Booster Shot', 'عناية بفيتامين C', 250],
+  ['visage-cetaphil', .54, 'Cetaphil', 'Crème hydratante', 'كريم مرطب'],
+  ['visage-bioderma', .94, 'Bioderma', 'Sensibio, eau micellaire', 'ماء ميسيلار سينسيبيو'],
+  ['visage-uriage-contour-yeux', .66, 'Uriage', 'Contour des yeux', 'عناية بمحيط العين']]],
+['corps', 'Corps et hygiène', 'الجسم والنظافة', [
+  ['corps-lipikar', 1, 'La Roche-Posay', 'Lipikar, huile lavante', 'زيت الاستحمام ليبيكار'],
+  ['corps-cavailles', .46, 'Cavaillès', 'Baume fondant corps', 'بلسم مغذٍّ للجسم'],
+  ['corps-isdin', .96, 'ISDIN', 'Spray solaire', 'بخاخ واقٍ من الشمس'],
+  ['corps-rexona', .56, 'Rexona', 'Déodorant bille', 'مزيل العرق']]],
+['cheveux', 'Soins capillaires', 'العناية بالشعر', [
+  ['capillaires-kerastase', .9, 'Kérastase', 'Résistance, shampooing', 'شامبو مقوٍّ للشعر'],
+  ['capillaires-elvive', .86, 'L’Oréal Elvive', 'Huile extraordinaire', 'زيت مغذٍّ للشعر'],
+  ['cheveux-cantu', .94, 'Cantu', 'Après-shampooing karité', 'بلسم بزبدة الشيا'],
+  ['capillaires-garnier', .46, 'Ultra Doux', 'Masque avocat et karité', 'ماسك بالأفوكادو والشيا'],
+  ['capillaires-pantene', 1, 'Pantene', 'Shampooing réparation', 'شامبو مصلح للشعر']]],
+['maquillage', 'Maquillage', 'المكياج', [
+  ['makeup-fond-teint', .82, ['Fond de teint', 'كريم أساس'], 'Teint', 'للبشرة'],
+  ['makeup-palette', .58, ['Palette', 'باليت'], 'Yeux', 'للعيون'],
+  ['makeup-mascara', .84, ['Mascara', 'ماسكارا'], 'Yeux', 'للعيون'],
+  ['makeup-rouge-levres', .7, ['Rouge à lèvres', 'أحمر الشفاه'], 'Lèvres', 'للشفاه']]],
+['appareils', 'Appareils beauté', 'أجهزة التجميل', [
+  ['appareil-brosse-soufflante', 1, ['Brosse soufflante', 'فرشاة هوائية'], 'Mise en forme', 'لتصفيف الشعر'],
+  ['appareil-lisseur', 1, ['Lisseur', 'مملس الشعر'], 'Lissage', 'لتمليس الشعر'],
+  ['appareil-fer-boucler', 1, ['Fer à boucler', 'مكواة تجعيد'], 'Boucles', 'لتجعيد الشعر'],
+  ['appareil-seche-cheveux', .8, ['Sèche-cheveux', 'مجفف الشعر'], 'Séchage', 'لتجفيف الشعر']]],
+['tondeuses', 'Tondeuses et matériel pro', 'معدات الحلاقة', [
+  ['pro-wahl', .88, 'Wahl', 'Tondeuse Magic Clip', 'ماكينة حلاقة'],
+  ['pro-babyliss', .86, 'BaBylissPRO', 'Tondeuse de finition', 'ماكينة تشذيب'],
+  ['pro-jrl', .94, 'JRL', 'Tondeuse professionnelle', 'ماكينة احترافية'],
+  ['pro-seche-cheveux', .76, 'BaBylissPRO', 'Sèche-cheveux pro', 'مجفف شعر احترافي']]],
+['ongles', 'Manucure et pédicure', 'الأظافر والقدمين', [
+  ['manucure-opi-envy', .64, 'OPI', 'Nail Envy, durcisseur', 'مقوي الأظافر'],
+  ['manucure-opi-vernis', .64, 'OPI', 'Vernis à ongles', 'طلاء الأظافر'],
+  ['manucure-cuccio-soak', .94, 'Cuccio', 'Bain lavande, camomille', 'نقع باللافندر والبابونج'],
+  ['manucure-cuccio-butter', .56, 'Cuccio', 'Beurre lait et miel', 'زبدة الحليب والعسل']]],
+['bebe', 'Bébé et maman', 'الأم والطفل', [
+  ['bebe-mustela', 1, 'Mustela', 'Gel lavant doux', 'غسول لطيف'],
+  ['bebe-waterwipes', .52, 'WaterWipes', 'Lingettes bébé', 'مناديل مبللة للأطفال'],
+  ['bebe-bioderma', .98, 'Bioderma', 'ABCDerm, eau micellaire', 'ماء ميسيلار للأطفال'],
+  ['bebe-sebamed', .82, 'Sebamed', 'Crème visage et corps', 'كريم للوجه والجسم']]],
+['parfums', 'Parfums et coffrets', 'العطور والهدايا', [
+  ['parfum-asad', .72, 'Lattafa', 'Asad', 'عطر أسد'],
+  ['parfum-vvlove', .9, 'V.V.Love', 'Coffret 3-en-1', 'علبة هدية 3 في 1', 120],
+  ['parfum-9pm', .78, 'Afnan', '9 PM', 'عطر 9 PM'],
+  ['parfum-aqua-pure', .72, 'Aqua Pure', 'Parfum', 'عطر']]],
+['bijoux', 'Bijoux et montres', 'المجوهرات والساعات', [
+  ['bijoux-collier', .82, ['Collier', 'قلادة'], 'Doré, en écrin', 'ذهبية اللون، في علبة'],
+  ['bijoux-montre-femme', .94, ['Montre femme', 'ساعة نسائية'], 'Bracelet brun', 'بسوار بني'],
+  ['bijoux-bracelets', .62, ['Bracelets', 'أساور'], 'Dorés', 'ذهبية اللون'],
+  ['bijoux-bague', .6, ['Bague', 'خاتم'], 'Dorée, en écrin', 'ذهبي اللون، في علبة']]],
+['lunettes', 'Lunettes', 'النظارات', [
+  ['lunettes-brunes', .38, ['Solaires brunes', 'نظارات شمسية بنية'], 'Grande monture', 'إطار كبير'],
+  ['lunettes-noires', .22, ['Solaires noires', 'نظارات شمسية سوداء'], 'Verres foncés', 'عدسات داكنة'],
+  ['lunettes-monture-noire', .27, ['Monture noire', 'إطار أسود'], 'Forme papillon', 'شكل الفراشة'],
+  ['lunettes-aviateur', .34, ['Solaires aviateur', 'نظارات أفياتور'], 'Monture dorée', 'شمسية، إطار ذهبي اللون']]]];
+const PRO = [   /* sans nom = article déjà dans un rayon, avec sa taille à côté du fauteuil */
+  ['pro-fauteuil', 1, ['Fauteuil barbier', 'كرسي حلاقة'], 'BX 2687-2 Golden', 'BX 2687-2 Golden'],
+  ['pro-wahl', .52], ['pro-jrl', .55],
+  ['pro-brosses', .46, ['Brosses rondes', 'فُرش دائرية'], 'Quatre diamètres', 'أربعة مقاسات'],
+  ['pro-babyliss', .52], ['pro-seche-cheveux', .44],
+  ['pro-wax', .5, 'Pro-Wax 100', 'Chauffe-cire', 'جهاز تسخين الشمع']];
+/* un produit par rayon, posé sur l'étagère d'accueil */
+const VITRINE = ['para-avene-mineral-spf50', 'visage-cerave-cleanser', 'corps-lipikar', 'capillaires-kerastase', 'makeup-palette', 'appareil-seche-cheveux', 'pro-wahl', 'manucure-opi-vernis', 'bebe-mustela', 'parfum-asad', 'bijoux-montre-femme', 'lunettes-brunes'];
+const DIM = {'para-avene-mineral-spf50':[219,445],'para-cerave-creme-visage':[192,504],'para-uriage-hyseac':[146,481],'para-eucerin-pigment-control':[163,443],'visage-cerave-cleanser':[219,540],'visage-arencia':[279,377],'visage-cetaphil':[438,540],'visage-bioderma':[167,410],'visage-uriage-contour-yeux':[180,540],'corps-lipikar':[171,540],'corps-cavailles':[370,362],'corps-isdin':[142,540],'corps-rexona':[100,287],'capillaires-kerastase':[188,429],'capillaires-elvive':[152,441],'cheveux-cantu':[197,540],'capillaires-garnier':[230,205],'capillaires-pantene':[154,465],'makeup-fond-teint':[96,366],'makeup-palette':[363,284],'makeup-mascara':[114,320],'makeup-rouge-levres':[73,304],'appareil-brosse-soufflante':[146,540],'appareil-lisseur':[135,540],'appareil-fer-boucler':[121,540],'appareil-seche-cheveux':[401,540],'pro-wahl':[223,540],'pro-babyliss':[131,540],'pro-jrl':[187,540],'pro-seche-cheveux':[471,540],'manucure-opi-envy':[220,540],'manucure-opi-vernis':[213,540],'manucure-cuccio-soak':[182,540],'manucure-cuccio-butter':[457,509],'bebe-mustela':[154,454],'bebe-waterwipes':[259,220],'bebe-bioderma':[150,401],'bebe-sebamed':[150,347],'parfum-asad':[464,511],'parfum-vvlove':[287,369],'parfum-9pm':[247,540],'parfum-aqua-pure':[393,463],'bijoux-collier':[257,301],'bijoux-montre-femme':[238,540],'bijoux-bracelets':[215,247],'bijoux-bague':[223,262],'lunettes-brunes':[288,149],'lunettes-noires':[283,86],'lunettes-monture-noire':[701,264],'lunettes-aviateur':[259,122],'pro-fauteuil':[343,436],'pro-brosses':[511,540],'pro-wax':[479,540]};
+
+/* ---------- Textes arabes. Le français est dans la page. */
+const AR = {skip: 'انتقل إلى الأقسام', maq: 'اقتراح موقع لمحل Beauty Face. نسخة تجريبية غير رسمية.', fermer: 'إغلاق هذه الرسالة', menu: 'القائمة',
+n1: 'الأقسام', n2: 'من داخل المحل', n3: 'للمحترفين', n4: 'العنوان والأوقات', liste: 'لائحتي',
+h1: 'في الداخلة، الجمال يسهر حتى منتصف الليل.', sub: 'عناية، مكياج، عطور، شعر ومعدات احترافية: اثنا عشر قسماً في شارع أحمد باحنيني، أمام تأمينات AXA.',
+voir: 'تصفّح الأقسام', ecrire: 'راسلنا على واتساب', douze: 'الأقسام الاثنا عشر',
+'r.h': 'جولة بين الأقسام', 'r.p': 'اضغط على أي منتج لإضافته إلى لائحتك، ثم أرسلها عبر واتساب. يجيبك المحل بالثمن ومدى التوفر.', 'r.s': 'ابحث عن منتج أو علامة', 'r.ph': 'CeraVe، ماسكارا، ماكينة…', 'r.ask': 'اسأل المحل',
+'r.note': 'الصور للتوضيح: قد تختلف المنتجات والأحجام في المحل. الأثمان المعروضة مأخوذة من إنستغرام المحل (نونبر ودجنبر 2026) ويجب تأكيدها.',
+'p.h': 'صور من داخل المحل', 'p.p': 'صور حقيقية التقطها المحل ونشرها على غوغل وإنستغرام.', 'p.1': 'معجون أسنان Marvis على المنضدة، وخلفه رفوف العناية', 'p.2': 'كريمات Bolireine للشعر المجعد', 'p.3': 'عطر 9 PM من Afnan عند فتح الكراتين', 'p.4': 'ساعة نسائية في علبتها', 'p.5': 'جهاز تسخين الشمع Pro-Wax 100 لمراكز التجميل',
+'a.h': '5,0 على غوغل، 38 تقييماً', 'a.1': 'اقرأ التقييمات', 'a.2': 'اترك تقييماً',
+'b.h': 'عندك صالون؟ جهّزه من هنا.', 'b.p': 'كراسي، ماكينات حلاقة، مجففات، فُرش وأجهزة شمع للحلاقين والكوافيرات ومراكز التجميل. أخبرنا بما تحتاجه ويجيبك المحل بالثمن.', 'b.a': 'اطلب عرض أثمان', materiel: 'معدات احترافية',
+'l.h': 'شارع أحمد باحنيني، أمام تأمينات AXA', 'l.p': '2 شارع أحمد باحنيني، المسيرة 2، الداخلة 73000', 'l.c': 'أوقات العمل', 'l.1': 'من الاثنين إلى السبت', 'l.2': '<span>من 11:00 إلى 16:00،</span> <span>ثم من 17:30 إلى منتصف الليل</span>', 'l.3': 'الأحد', 'l.4': 'من 18:00 إلى منتصف الليل', 'l.m': 'خريطة: Beauty Face، شارع أحمد باحنيني، الداخلة',
+itin: 'الاتجاهات', appeler: 'اتصل', contact: 'تواصل سريع', 'f.s': 'العلامات المذكورة ملك لأصحابها. لائحتك تبقى على جهازك، وهذا الموقع لا يسجل أي شيء. الخريطة من Google Maps.',
+fermerL: 'إغلاق', 'd.0': 'لائحتك فارغة. اضغط على منتج في الأقسام، أو اكتب هنا ما تبحث عنه.', 'd.1': 'منتج آخر؟', 'd.2': 'العلامة، اللون، الحجم…', 'd.3': 'كيف تريد استلامه؟', 'd.4': 'سآتي إلى المحل', 'd.5': 'أطلب التوصيل', 'd.6': 'سيخبرك المحل إن كان ذلك ممكناً، وبأي ثمن.', 'd.7': 'اسمك (اختياري)', 'd.8': 'أرسل عبر واتساب'};
+const JS = {
+fr: {add: 'ajouter à ma liste', on: n => `Ajouté à votre liste, ${n} au total`, nb: n => `Ma liste, ${n} ${n > 1 ? 'articles' : 'article'}`, moins: 'Enlever un', plus: 'Ajouter un',
+  open: h => `Ouvert, ferme à ${h}`, shut: h => `Fermé, ouvre à ${h}`, h: m => m === 1440 ? 'minuit' : `${m / 60 | 0}h${m % 60 || ''}`,
+  none: q => `« ${q} » n'est pas sur ce site, mais il est peut-être en magasin.`, res: n => `${n} ${n > 1 ? 'produits trouvés' : 'produit trouvé'}`,
+  hello: 'Bonjour Beauty Face, je cherche un produit : ', pro: "Bonjour Beauty Face, j'ai un salon et je voudrais un devis pour : ", ask: q => `Bonjour Beauty Face, avez-vous ce produit : ${q} ?`,
+  m: ['Bonjour Beauty Face, je cherche :', 'Autre produit : ', 'Je passe en boutique.', 'Pouvez-vous me livrer ?', 'Prénom : ', 'Pouvez-vous me dire le prix et si c’est disponible ? Merci !'], vu: p => `vu à ${p} DH sur Instagram`},
+ar: {add: 'أضف إلى لائحتي', on: n => `أضيف إلى لائحتك، المجموع ${n}`, nb: n => `لائحتي، ${n}`, moins: 'إنقاص واحد', plus: 'إضافة واحد',
+  open: h => `مفتوح الآن، يغلق ${h}`, shut: h => `مغلق الآن، يفتح ${h}`, h: m => m === 1440 ? 'عند منتصف الليل' : `على الساعة ${m / 60 | 0}:${String(m % 60).padStart(2, 0)}`,
+  none: q => `«${q}» غير موجود في الموقع، لكنه قد يكون متوفراً في المحل.`, res: n => `عدد المنتجات: ${n}`,
+  hello: 'السلام عليكم Beauty Face، أبحث عن منتج: ', pro: 'السلام عليكم Beauty Face، عندي صالون وأريد عرض أثمان لـ: ', ask: q => `السلام عليكم Beauty Face، هل يتوفر عندكم: ${q}؟`,
+  m: ['السلام عليكم Beauty Face، أبحث عن:', 'منتج آخر: ', 'سآتي إلى المحل.', 'هل يمكنكم التوصيل؟', 'الاسم: ', 'ما هو الثمن وهل المنتج متوفر؟ شكراً!'], vu: p => `شوهد بثمن ${p} درهم على إنستغرام`}};
+
+const $ = id => document.getElementById(id), all = (s, r = document) => [...r.querySelectorAll(s)];
+const calme = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const store = {get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch {} }};
+const esc = s => s.replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const P = {}; for (const [r, fr, ar, items] of RAYONS) for (const p of items) P[p[0]] = {p, txt: [fr, ar]};
+for (const p of PRO) if (p[2]) P[p[0]] = {p, txt: ['matériel pro salon', 'معدات']};
+const nom = p => Array.isArray(p[2]) ? p[2][+(L === 'ar')] : p[2], desc = p => p[L === 'ar' ? 4 : 3];
+const wa = t => 'https://wa.me/212623424353?text=' + encodeURIComponent(t);
+
+/* ---------- langue */
+let L = new URLSearchParams(location.search).get('lang') || store.get('bf-langue'); if (L !== 'ar') L = 'fr';
+const FR = {}, ATTR = {al: 'aria-label', ph: 'placeholder', ti: 'title'};
+all('[data-t]').forEach(e => FR[e.dataset.t] = e.innerHTML);
+for (const a in ATTR) all(`[data-${a}]`).forEach(e => FR[e.dataset[a]] = e.getAttribute(ATTR[a]));
+function langue() {
+  const T = L === 'ar' ? AR : FR;
+  document.documentElement.lang = L; document.documentElement.dir = L === 'ar' ? 'rtl' : 'ltr';
+  all('[data-t]').forEach(e => e.innerHTML = T[e.dataset.t]);
+  for (const a in ATTR) all(`[data-${a}]`).forEach(e => e.setAttribute(ATTR[a], T[e.dataset[a]]));
+  $('langue').textContent = L === 'ar' ? 'Français' : 'العربية'; $('langue').lang = L === 'ar' ? 'fr' : 'ar';
+  all('[data-wa]').forEach(e => e.href = wa(JS[L][e.dataset.wa]));
+  rayons(); cherche(); liste(); horaires();
+}
+$('langue').onclick = () => { L = L === 'ar' ? 'fr' : 'ar'; store.set('bf-langue', L); langue(); };
+
+/* ---------- étagères */
+const img = (id, s, k, hero) => { const [w, h] = DIM[id] || [300, 500]; return `<span class="im"><img src="img/${id}.webp" width="${w}" height="${h}" alt="" style="--s:${s};--k:${k}"${hero ? '' : ' loading="lazy"'}></span>`; };
+const carte = (p, k, s = p[1]) => `<li class="prod" data-p="${p[0]}"><button type="button" data-add="${p[0]}">${img(p[0], s, k)}<span class="lab"><b>${nom(p)}</b>${desc(p)}<i aria-hidden="true"></i></span>${p[5] ? `<span class="prix" dir="ltr" style="--s:${s}">${p[5]} DH</span>` : ''}<span class="sr">, ${JS[L].add}</span></button></li>`;
+function rayons() {
+  const o = L === 'ar' ? 'fr' : 'ar', la = $('rayonsG').firstChild ? ' la' : '';   // redessiné au changement de langue : plus rien à dévoiler
+  $('heroR').innerHTML = VITRINE.map((id, k) => { const r = RAYONS[k]; return `<li class="prod"><a href="#r-${r[0]}">${img(id, P[id].p[1], k, 1)}<span class="lab"><span>${r[L === 'ar' ? 2 : 1]}</span></span></a></li>`; }).join('');
+  $('rayonsG').innerHTML = RAYONS.map(([id, fr, ar, items]) => `<section class="shelf${la}" id="r-${id}" aria-labelledby="t-${id}"><div class="sign"><h3 id="t-${id}">${L === 'ar' ? ar : fr}</h3><span lang="${o}" dir="${o === 'ar' ? 'rtl' : 'ltr'}">${L === 'ar' ? fr : ar}</span></div><ul class="row">${items.map((p, k) => carte(p, k)).join('')}</ul></section>`).join('');
+  $('proR').innerHTML = PRO.map(([id, s], k) => carte(P[id].p, k, s)).join('');
+}
+
+/* ---------- recherche */
+const plat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, '').toLowerCase();
+function cherche() {
+  const q = $('q').value.trim(), mots = plat(q).split(/\s+/).filter(Boolean); let n = 0;
+  all('.shelf').forEach(s => { let v = 0; all('.prod', s).forEach(li => { const {p, txt} = P[li.dataset.p], foin = plat([p[2], p[3], p[4], txt].flat().join(' ')); const ok = mots.every(m => foin.includes(m)); li.hidden = !ok; v += ok; }); s.hidden = !v; n += v; if (q) s.classList.add('la'); });
+  $('vide').hidden = !!n; $('nbRes').textContent = q ? JS[L].res(n) : '';
+  if (!n) { $('videT').textContent = JS[L].none(q); $('videA').href = wa(JS[L].ask(q)); }
+}
+$('q').oninput = cherche;
+
+/* ---------- ma liste (gardée sur le téléphone) */
+let sac = {}; try { for (const [k, v] of Object.entries(JSON.parse(store.get('bf-liste')) || {})) if (P[k] && v > 0) sac[k] = Math.min(99, v | 0); } catch {}
+const mode = () => document.querySelector('[name=mode]:checked').value;
+function message() {
+  const m = JS[L].m, x = $('autre').value.trim(), who = $('nom').value.trim();
+  return [m[0], ...Object.entries(sac).map(([id, q], k) => { const p = P[id].p; return `${k + 1}. ${nom(p)}, ${desc(p)}${q > 1 ? ` (x${q})` : ''}${p[5] ? `, ${JS[L].vu(p[5])}` : ''}`; }),
+    ...(x ? [m[1] + x] : []), '', mode() === 'liv' ? m[3] : m[2], ...(who ? [m[4] + who] : []), m[5]].join('\n');
+}
+const total = () => Object.values(sac).reduce((a, b) => a + b, 0);
+function envoi() { const plein = Object.keys(sac).length || $('autre').value.trim(); $('envoi').hidden = !plein; $('envoi').href = wa(message()); $('aide').hidden = mode() !== 'liv'; }
+function liste() {
+  const n = total(), t = JS[L];
+  all('[data-nb]').forEach(e => e.textContent = n); all('[data-liste]').forEach(e => { e.setAttribute('aria-label', t.nb(n)); e.classList.toggle('plein', n > 0); }); $('rien').hidden = !!n;
+  $('lignes').innerHTML = Object.entries(sac).map(([id, q]) => { const p = P[id].p; return `<li><img src="img/${id}.webp" alt=""><p><b>${nom(p)}</b>${desc(p)}</p><div class="qte"><button class="rond" type="button" data-id="${id}" data-d="-1" aria-label="${t.moins} : ${esc(nom(p))}"><svg class="i"><use href="#moins"/></svg></button><b>${q}</b><button class="rond" type="button" data-id="${id}" data-d="1" aria-label="${t.plus} : ${esc(nom(p))}"><svg class="i"><use href="#plus"/></svg></button></div></li>`; }).join('');
+  all('[data-add]').forEach(b => { const q = sac[b.dataset.add]; b.parentNode.classList.toggle('mis', !!q); b.querySelector('i').innerHTML = q || '<svg><use href="#plus"/></svg>'; });
+  store.set('bf-liste', JSON.stringify(sac)); envoi();
+}
+const change = (id, d) => { sac[id] = Math.min(99, (sac[id] || 0) + d); if (sac[id] < 1) delete sac[id]; liste(); };
+let tt; const toast = t => { $('toast').textContent = t; $('toast').classList.add('on'); clearTimeout(tt); tt = setTimeout(() => $('toast').classList.remove('on'), 3000); };
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-add]'); if (!b) return;
+  change(b.dataset.add, 1); toast(JS[L].on(total())); vole(b.querySelector('img'));
+});
+$('lignes').onclick = e => {
+  const b = e.target.closest('[data-d]'); if (!b) return;
+  const {id, d} = b.dataset; change(id, +d);
+  ($('lignes').querySelector(`[data-id="${id}"][data-d="${d}"]`) || $('ferme')).focus();
+};
+$('d').addEventListener('input', envoi);
+all('[data-liste]').forEach(b => b.onclick = () => $('d').showModal());
+$('ferme').onclick = () => $('d').close();
+$('d').onclick = e => { if (e.target === $('d')) $('d').close(); };
+$('maquette').querySelector('button').onclick = () => $('maquette').remove();
+all('[data-itin]').forEach(a => a.href = 'https://www.google.com/maps/dir/?api=1&destination=23.6891378,-15.9421758&destination_place_id=ChIJcyyzVQBJIgwR8cKHzmrON5s');
+
+/* ---------- horaires (minutes depuis minuit ; 1440 = minuit).
+   Le Maroc est à l'heure GMT toute l'année depuis le 20 septembre 2026. On lit donc l'heure UTC :
+   le résultat est juste même sur un vieux téléphone qui applique encore l'ancienne heure GMT+1. */
+const CRENEAUX = j => j === 'Sun' ? [[1080, 1440]] : [[660, 960], [1050, 1440]];
+function horaires() {
+  const f = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {timeZone: 'UTC', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'}).formatToParts(new Date()).map(x => [x.type, x.value]));
+  const m = f.hour * 60 + +f.minute, c = CRENEAUX(f.weekday), o = c.find(([a, b]) => m >= a && m < b), t = JS[L];
+  all('[data-etat]').forEach(e => { e.textContent = o ? t.open(t.h(o[1])) : t.shut(t.h(c.find(([a]) => m < a)[0])); e.classList.toggle('ouvert', !!o); });
+  $('dim').classList.toggle('jour', f.weekday === 'Sun'); $('sem').classList.toggle('jour', f.weekday !== 'Sun');
+}
+setInterval(horaires, 30000);
+langue();
+
+/* ---------- animations (Motion). Sans la bibliothèque, tout reste visible. */
+function vole(i) {
+  const M = window.Motion; if (!M || calme) return;
+  const but = all('[data-liste]').find(b => b.offsetParent), a = i.getBoundingClientRect(), z = but.getBoundingClientRect(), g = i.cloneNode(); g.className = 'vol'; g.removeAttribute('style');
+  Object.assign(g.style, {left: a.left + 'px', top: a.top + 'px', width: a.width + 'px', height: a.height + 'px'}); document.body.append(g);
+  M.animate(g, {x: z.left + z.width / 2 - a.left - a.width / 2, y: [0, -46, z.top + z.height / 2 - a.top - a.height / 2], scale: [1, 1.08, .16], rotate: [0, -8, 14], opacity: [1, 1, .2]}, {duration: .62, ease: 'easeInOut'}).then(() => { g.remove(); M.animate(but.querySelector('b'), {scale: [1, 1.5, 1]}, {duration: .35}); });
+  M.animate(i, {scaleY: [1, .9, 1.04, 1]}, {duration: .4});
+}
+addEventListener('DOMContentLoaded', () => {
+  const M = window.Motion; if (!M || calme) return;
+  document.documentElement.classList.add('anime');
+  M.inView('.shelf .row, #proR', e => e.closest('.shelf, .pro').classList.add('la'), {amount: .35});
+});
+</script>
+</body>
+</html>

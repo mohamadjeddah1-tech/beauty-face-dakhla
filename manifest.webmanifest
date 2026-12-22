@@ -1,0 +1,16 @@
+{
+  "name": "Beauty Face Dakhla",
+  "short_name": "Beauty Face",
+  "description": "Cosmétiques, maquillage, parfums et coiffure à Dakhla",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d6001c",
+  "theme_color": "#d6001c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
